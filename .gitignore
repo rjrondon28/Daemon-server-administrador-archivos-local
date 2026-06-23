@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.claude
+.claude-flow
+.swarn
+.mcp.json
+CLAUDE.md
+repomix-output.xml
+PLAN.md
+Guia_Uso_Openrouter.txt
+.env
+.env.local
+
+# Carpeta con nombre inválido creada accidentalmente por el daemon
+.../
+ruvector.db
